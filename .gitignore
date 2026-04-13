@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.ipynb_checkpoints/
+
+# Training artifacts
+*.pth
+*.pt
+*.ckpt
+*.pdf

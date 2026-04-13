@@ -1,0 +1,8 @@
+torch
+numpy
+pandas
+tiktoken
+matplotlib
+tqdm
+requests
+tensorflow
