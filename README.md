@@ -43,11 +43,3 @@ This demonstrates direct adaptation of a generative LLM backbone to a supervised
 - training/validation metrics and inference examples
 
 This project is inspired by _Build a Large Language Model From Scratch_ and extends the core GPT construction workflow into a production-style classification system.
-
-## Project Structure
-
-- `src/`: GPT model implementation (`attention`, `transformer_block`, `gpt_model`)
-- `notebooks/`: end-to-end experimentation and training notebook
-- `data/`: raw dataset artifacts and train/validation/test splits
-- `assets/`: images used in documentation
-- `tests/`: lightweight smoke tests for model wiring
