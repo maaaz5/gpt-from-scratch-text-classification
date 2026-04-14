@@ -32,8 +32,6 @@ For classification, the language-modeling output layer (token-vocabulary logits)
 - class `0`: not spam
 - class `1`: spam
 
-This demonstrates direct adaptation of a generative LLM backbone to a supervised classification objective.
-
 ## Notebook Workflow
 
 - dataset download, balancing, and split creation
